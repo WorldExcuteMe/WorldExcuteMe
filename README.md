@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi,there I'm HQEmployer 👋
 
-<!--
-**WorldExcuteMe/WorldExcuteMe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate student majoring in **Cyberspace Security**, currently focused on **cybersecurity** and **white-box security auditing**. 
 
-Here are some ideas to get you started:
+### 🔍 Focus & Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Focus Areas**: White-Box Security Auditing, Source Code Review, Vulnerability Research
+- **Primary Languages**:
+
+  [https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
+  [https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
+
+### 🎮 Beyond Security
+
+- Former **MCSR (Minecraft Speedrunning) 1.16.1 Java Edition** player.
+- Contributing on a 1.16.1 BINGO mod **BoardRaid** 
+
+### 📫 Contact
+
+Feel free to reach out via email:
+
+[[https://img.shields.io/badge/Proton_Mail-WorldExcuteMe%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white]](mailto:WorldExcuteMe@proton.me)
+[[https://img.shields.io/badge/QQ_Mail-1602684362%40qq.com-12B7F5?style=flat-square&logo=tencentqq&logoColor=white]](mailto:1602684362@qq.com)
