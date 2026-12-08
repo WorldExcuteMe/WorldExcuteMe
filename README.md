@@ -1,6 +1,6 @@
-# Hi,there I'm HQEmployer 👋
+# Hi there, I'm HQEmployer 👋
 
-I'm an undergraduate student majoring in **Cyberspace Security**, currently focused on **cybersecurity** and **white-box security auditing**. 
+I'm an undergraduate student majoring in **Cyberspace Security**, currently focused on **cybersecurity** and **white-box security auditing**.
 
 ### 🔍 Focus & Tech Stack
 
@@ -13,7 +13,7 @@ I'm an undergraduate student majoring in **Cyberspace Security**, currently focu
 ### 🎮 Beyond Security
 
 - Former **MCSR (Minecraft Speedrunning) 1.16.1 Java Edition** player.
-- Contributing on a 1.16.1 BINGO mod **BoardRaid** 
+- Contributing to a 1.16.1 BINGO mod **BoardRaid**.
 
 ### 📫 Contact
 
