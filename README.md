@@ -1,14 +1,19 @@
 # Hi there, I'm HQEmployer 👋
 
-I'm an undergraduate student majoring in **Cyberspace Security**, currently focused on **cybersecurity** and **white-box security auditing**.
+I'm an undergraduate student majoring in **Cyberspace Security**, currently focused on **cybersecurity**, **white-box security auditing**, and **LLM Agent-driven frontier vulnerability research**.
 
 ### 🔍 Focus & Tech Stack
 
-- **Focus Areas**: White-Box Security Auditing, Source Code Review, Vulnerability Research
+- **Focus Areas**: White-Box Security Auditing, Source Code Review, LLM Agent-Driven Vulnerability Research
 - **Primary Languages**:
 
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+
+- **Currently Learning**:
+
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
 
 ### 🎮 Beyond Security
 
